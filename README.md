@@ -13,6 +13,7 @@ Features:
 - Accessibility: Includes a color-blind-friendly grayscale theme for improved accessibility.
 
 Exercises
+
 Posture Pop includes a collection of exercises targeting different areas involved in posture, including:
 - Chest Openers
 - Wall Angels
@@ -24,6 +25,7 @@ Posture Pop includes a collection of exercises targeting different areas involve
 - Glute Bridges
 - Superman
 - Bent Over Rows
+  
 Users can select their preferred exercises, track repetitions, and earn points as they complete their routines.
 
 Built With:
@@ -31,7 +33,7 @@ Built With:
 - SwiftUI – User interface and app development
 - AVFoundation – Audio playback for customizable reminder sounds
 
-Design
+Design: 
 Posture Pop features a clean, approachable interface with a pastel color palette of lavender, blue, and green. Its design emphasizes simplicity, accessibility, and motivation, making posture improvement feel less like a chore and more like a daily habit.
 
 Getting Started
@@ -39,7 +41,7 @@ Getting Started
 2. Open the Swift package in Xcode or a compatible Swift Playgrounds environment.
 3. Build and run the app on a supported iOS device or simulator.
 
-Project Goal
+Project Goal: 
 Posture Pop was created to make posture improvement more accessible and sustainable by combining exercise routines with the motivational elements of gamified apps.
 
 Small habits. Better posture. Greater confidence.
